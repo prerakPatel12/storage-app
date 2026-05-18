@@ -1,0 +1,85 @@
+.dnd-wrapper { width: 100%; }
+
+.dnd-zone {
+  border: 2px dashed #4a90e2;
+  border-radius: 12px;
+  padding: 36px 24px;
+  text-align: center;
+  cursor: pointer;
+  background: #f0f6ff;
+  transition: all 0.2s ease;
+  user-select: none;
+}
+
+.dnd-zone:hover,
+.dnd-zone--active {
+  background: #daeaff;
+  border-color: #1a6ed8;
+  transform: scale(1.01);
+}
+
+.dnd-icon { font-size: 2.5rem; margin-bottom: 8px; }
+.dnd-title { font-size: 1.1rem; font-weight: 600; color: #1a3a5c; margin: 0; }
+.dnd-sub { font-size: 0.85rem; color: #6b7c93; margin: 4px 0 0; }
+
+.dnd-queue {
+  margin-top: 16px;
+  background: #fff;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.dnd-queue-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 14px;
+  background: #f5f5f5;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #444;
+}
+
+.dnd-clear-btn {
+  background: none;
+  border: none;
+  color: #4a90e2;
+  cursor: pointer;
+  font-size: 0.8rem;
+}
+
+.dnd-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 14px;
+  border-top: 1px solid #f0f0f0;
+  font-size: 0.85rem;
+}
+
+.dnd-item-name {
+  flex: 1;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  color: #333;
+}
+
+.dnd-progress-bar {
+  flex: 0 0 120px;
+  height: 6px;
+  background: #e0e0e0;
+  border-radius: 3px;
+  overflow: hidden;
+}
+
+.dnd-progress-fill {
+  height: 100%;
+  background: #4a90e2;
+  transition: width 0.2s ease;
+}
+
+.dnd-badge { font-size: 0.8rem; font-weight: 700; padding: 2px 8px; border-radius: 12px; }
+.dnd-badge--done { background: #e6f9ec; color: #1e8a3e; }
+.dnd-badge--error { background: #fde8e8; color: #c0392b; }
